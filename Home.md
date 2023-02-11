@@ -3,7 +3,7 @@ DBADashExt is an alerting extension to the DBADash SQL Monitoring tool. It relie
 
 ## Disclaimer
 Before anything, it's important to know few things about DBADashExt:
-* it's not an automatic tool: you define few things and presto! you have your alert - there's a bit of a work required.
+* it's not an automatic tool: you define few things and presto! you have your alert - no, it doesn't work like that. There's a bit of a work required.
 * as with any pieces of software, there may be bugs and / or there may be things that were not done the way you probably would - for this, we have the Discussions button above :)
 * I am not familiar with GitHub, this is my first project I am taking it out in the open at this scale - so I may not use GitHub as you might or not following any best practices that may be there. I am only human and one that managed to screw up few GitHub repos in the past. So please be gentle...
 
