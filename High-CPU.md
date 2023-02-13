@@ -16,8 +16,8 @@ The first step in troubleshooting this alert is to check the Performance Summary
 * look for I/O intensive queries (increased levels of CPU may be just a symptom and the root cause can be a query doing a lot of I/O)
 
 ## Useful scripts
-1. sp_BlitzCache @SortOrder='cpu' -- or @SortOrder = 'avg cpu'
-2. sp_WhoIsActive
+1. [Brent Ozar's sp_BlitzCache](https://github.com/BrentOzarULTD/SQL-Server-First-Responder-Kit#sp_blitzcache-find-the-most-resource-intensive-queries) 
+2. [Adam Machanic's sp_WhoIsActive](http://whoisactive.com/docs/26_delta/)
 3. ...
 
 ## Sample alert
