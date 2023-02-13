@@ -1,5 +1,5 @@
 ## Description
-The High CPU Alert is raised when the CPU on any of the monitored servers breaches the threshold set in the configuration tables. Once the High CPU alert is triggered, the alert is considered to be ON for the affected servers. When the condition clears on any of the affected server, where this alert is ON, the **High CPU - Recovery** notification is sent out and the status for High CPU is set to OFF.
+The High CPU Alert is raised when the CPU on any of the monitored servers breaches the threshold set in the configuration tables. Once the High CPU alert is triggered, the alert is considered to be ON for the affected servers. When the condition clears on any of the affected server, where this alert is ON, the **High CPU - Recovery** notification is sent out and the status for High CPU is set to OFF. This process checks and notifies for both situations.
 
 ## Check frequency
 By default, CPU is checked every minute. This can be changed by changing the frequency of the SQL Agent job.
