@@ -16,7 +16,9 @@ The first step in troubleshooting this alert is to check the Performance Summary
 * look for I/O intensive queries (increased levels of CPU may be just a symptom and the root cause can be a query doing a lot of I/O)
 
 ## Useful scripts
-n/a
+1. sp_BlitzCache @SortOrder='cpu' -- or @SortOrder = 'avg cpu'
+2. sp_WhoIsActive
+3. ...
 
 ## Sample alert
 This is a sample alert:
