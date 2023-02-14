@@ -11,8 +11,8 @@ This being said, a bit of a history...
 ## How it all started
 The need for an alerting system started when I was monitoring a bunch of AWS RDSs. At the time, AWS did not offered support for Database Mail on RDSs and the SQL instances were really locked down. So I started working on a framework that would allow me to:
 1. collect some metrics locally and do some analysis on them
-2. if any of these metrics were breaching some defined thresholds, some metadata about the alert to be raised were sent to a central server for relaying
-3. the central server relayed the message via the defined channels (email or Slack webhooks) and the logged the details for a weekly summary reporting
+2. if any of these metrics were breaching some defined thresholds, then some metadata about the alert was sent to a central server for relaying (and building the actual message)
+3. the central server relayed the message via the defined channels (email or Slack webhooks) and then logged the details for a weekly summary reporting
 
 In the meantime, I was also testing some monitoring tools from various vendors, but none was selected. Then DBADash came in thru the door. It wasn't love at first sight, but it had a certain appeal. I started working with the tool, discovering its features and hidden gems and ... rest is history. There was only one thing: it was lacking alerting. I was still using two things for the same purpose.
 
