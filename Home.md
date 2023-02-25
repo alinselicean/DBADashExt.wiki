@@ -31,10 +31,18 @@ The whole framework revolves around few tables. Few of these tables are used to 
 details to be added
 
 ### ext.enum_alert_levels
-details to be added
+This table stores a list (enumeration) of all the accepted alert levels. The description of the predefined alert levels can be customized, but the associated IDs cannot.
 
 ### ext.parameters
-details to be added
+This table stores all the runtime parameters used within the framework. The following section shows the accepted parameters, their meaning and accepted values. Some of these parameters have default values, some do not. Default values usually means what the framework will use when the corresponding parameter is missing.
+
+* **Alert/DBMailProfile**: Database Mail profile to be used to send notifications (no default value)
+* **DBADash/DatabaseName**: The name of the DBADash repository database (if missing, it defaults to DBADashDB)
+* **Reports/TopBlockers/IncludeWithAlert**: Flag to include the Top Head Blockers report as part of the alert or not (1=yes, 0=no (default))
+* **Reports/TopBlockers/MinBlockedWaitTimeMs**: The wait time (in milliseconds) threshold for top blockers (it defaults to 10000ms)
+* **Reports/TopBlockers/TopNRows**: The number of top blockers to be included in the report (it defaults to 5)
+
+![image](https://user-images.githubusercontent.com/20295322/221375051-288bee43-a58b-43d5-b323-0d1bf64f3618.png)
 
 ### ext.alerts
 This is the main table and stores all the definitions for all the alerts:
