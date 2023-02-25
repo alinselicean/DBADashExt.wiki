@@ -27,7 +27,7 @@ And now some food for the nerds in us. The goodies, the technical stuff
 I will not go into technical details on how DBADash works. Simply because I don't know :) The little that I know is that all this framework has to sit outside the DBADash repository database, at least for now, due to how upgrades are working: anything extra gets dumped. And this is why the alerting framework sits in its own database, called **DBADashExt**. If and when the DBADash upgrade process will change and allow other objects to co-exist, I will reconsider this, but for now it's like this.
 
 The whole framework revolves around few tables. Few of these tables are used to define the environment, while others are used to define de alerts for each of the environments.
-### ext.environent
+### ext.environment
 details to be added
 
 ### ext.enum_alert_levels
