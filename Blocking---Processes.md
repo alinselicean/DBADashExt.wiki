@@ -1,8 +1,8 @@
 ## Description
-
+This alert checks for blocked process and triggers an alert when the blocked processes are exceeding a certain number and/or wait duration (expressed in milliseconds).
 
 ## Check frequency
-By default, process runs every minute, but notifications are sent out based on the [repeat_notification_interval] setting (at the alert level, expressed in minutes). 
+By default, the check runs every minute, but notifications are sent out based on the [repeat_notification_interval] setting (at the alert level, expressed in minutes).
 
 ## Job
 The SQL Agent job implementing this check is called "dba - alert blocking".
@@ -24,4 +24,5 @@ More info on the blocking topic:
 
 ## Sample alert
 This is a sample alert:
+![image](https://user-images.githubusercontent.com/20295322/233853060-f1236064-4305-4916-97df-e0fa9d349463.png)
 
