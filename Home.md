@@ -38,7 +38,6 @@ This table stores all the runtime parameters used within the framework. The foll
 
 * **Alert/DBMailProfile**: Database Mail profile to be used to send notifications (no default value)
 * **DBADash/DatabaseName**: The name of the DBADash repository database (if missing, it defaults to DBADashDB)
-* **Reports/TopBlockers/IncludeWithAlert**: Flag to include the Top Head Blockers report as part of the alert or not (1=yes, 0=no (default))
 * **Reports/TopBlockers/MinBlockedWaitTimeMs**: The wait time (in milliseconds) threshold for top blockers (it defaults to 10000ms)
 * **Reports/TopBlockers/TopNRows**: The number of top blockers to be included in the report (it defaults to 5)
 
