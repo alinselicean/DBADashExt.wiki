@@ -28,7 +28,7 @@ I will not go into technical details on how DBADash works. Simply because I don'
 
 The whole framework revolves around few tables. Few of these tables are used to define the environment, while others are used to define de alerts for each of the environments.
 ### ext.environment
-details to be added
+This table holds an enum list of all available environments. A wild card "*" is provided in case there the environment is not relevant. However, the recommendation is to avoid using it as it provides more flexibility in defining / testing the alerts.
 
 ### ext.enum_alert_levels
 This table stores a list (enumeration) of all the accepted alert levels. The description of the predefined alert levels can be customized, but the associated IDs cannot.
